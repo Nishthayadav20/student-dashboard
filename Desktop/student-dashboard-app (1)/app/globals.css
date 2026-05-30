@@ -190,6 +190,11 @@ a[href*="v0.app"] {
   opacity: 0 !important;
 }
 
-a[href*="v0.dev"] {
+a[href*="v0.dev"],
+a[href*="v0.dev"] *,
+div:has(> a[href*="v0.dev"]) {
   display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
 }
