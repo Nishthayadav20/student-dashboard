@@ -1,0 +1,47 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+/* Your existing CSS remains unchanged above */
+
+/* ========================= */
+/* HIDE v0 BADGE */
+/* ========================= */
+
+/* Hide links pointing to v0 */
+a[href*="v0.dev"],
+a[href*="v0.app"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Hide common v0 badge elements */
+[class*="v0"],
+[class*="V0"],
+[id*="v0"],
+[id*="V0"] {
+  display: none !important;
+}
+
+/* Hide fixed bottom-right badges */
+div[style*="position: fixed"][style*="bottom"],
+a[style*="position: fixed"][style*="bottom"] {
+  display: none !important;
+}
+
+/* Hide badge containers often used by v0 */
+[data-v0],
+[data-v0-badge],
+[data-testid*="v0"],
+[data-testid*="badge"] {
+  display: none !important;
+}
+
+/* Last-resort rule */
+body > div:last-child:has(a[href*="v0"]),
+body > a[href*="v0"] {
+  display: none !important;
+}
