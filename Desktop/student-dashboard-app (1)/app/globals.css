@@ -190,14 +190,6 @@ a[href*="v0.app"] {
   opacity: 0 !important;
 }
 
-/* Hide common v0 badge containers */
-[class*="v0"],
-[id*="v0"] {
+a[href*="v0.dev"] {
   display: none !important;
-}
-
-/* Hide bottom-right fixed badges */
-a[style*="position: fixed"],
-div[style*="position: fixed"] {
-  z-index: -9999 !important;
 }
